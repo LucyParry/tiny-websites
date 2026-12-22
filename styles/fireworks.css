@@ -1,0 +1,69 @@
+@keyframes firework {
+    0% {
+        transform: translate(var(--x), var(--initialY));
+        width: var(--initial-size);
+        opacity: 1;
+    }
+
+    50% {
+        width: var(--initial-size);
+        opacity: 1;
+    }
+
+    100% {
+        width: var(--finalSize);
+        opacity: 0;
+    }
+}
+
+
+.firework {
+    --initial-size: 1vmin;
+    --mid-size: 2vmin;
+    --finalSize: 50vmin;
+    --particleSize: 0.15vmin;
+    --color1: pink;
+    --color2: white;
+    --color3: fuchsia;
+    --color4: orchid;
+    --color5: plum;
+    --color6: lavender;
+    --y: -30vmin;
+    --x: -50%;
+    --initialY: 60vmin;
+    animation: firework 3s infinite;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, var(--y));
+    aspect-ratio: 1;
+    background:
+    /* radial gradient(shape (at position), starting colour at particleSize, ending black at 0)) position */
+    radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 50% 0%,
+    /* bottom right */
+    radial-gradient(circle, var(--color5) var(--particleSize), #000000 0) 80% 90%, radial-gradient(circle, var(--color6) var(--particleSize), #000000 0) 95% 90%, radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 90% 70%, radial-gradient(circle, var(--color2) var(--particleSize), #000000 0) 100% 60%, radial-gradient(circle, var(--color3) var(--particleSize), #000000 0) 55% 80%, radial-gradient(circle, var(--color4) var(--particleSize), #000000 0) 70% 77%,
+    /* bottom left */
+    radial-gradient(circle, var(--color5) var(--particleSize), #000000 0) 22% 90%, radial-gradient(circle, var(--color6) var(--particleSize), #000000 0) 45% 90%, radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 33% 70%, radial-gradient(circle, var(--color2) var(--particleSize), #000000 0) 10% 60%, radial-gradient(circle, var(--color3) var(--particleSize), #000000 0) 31% 80%, radial-gradient(circle, var(--color4) var(--particleSize), #000000 0) 28% 77%, radial-gradient(circle, var(--color5) var(--particleSize), #000000 0) 13% 72%,
+    /* top left */
+    radial-gradient(circle, var(--color6) var(--particleSize), #000000 0) 80% 10%, radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 95% 14%, radial-gradient(circle, var(--color2) var(--particleSize), #000000 0) 90% 23%, radial-gradient(circle, var(--color3) var(--particleSize), #000000 0) 100% 43%, radial-gradient(circle, var(--color4) var(--particleSize), #000000 0) 85% 27%, radial-gradient(circle, var(--color5) var(--particleSize), #000000 0) 77% 37%, radial-gradient(circle, var(--color6) var(--particleSize), #000000 0) 60% 7%,
+    /* top right */
+    radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 22% 14%, radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 45% 20%, radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 33% 34%, radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 10% 29%, radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 31% 37%, radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 28% 7%, radial-gradient(circle, var(--color1) var(--particleSize), #000000 0) 13% 42%;
+    background-size: var(--initial-size) var(--initial-size);
+    background-repeat: no-repeat;
+}
+
+
+
+   .firework:nth-child(2) {
+        --x: 30vmin;
+        --color1: pink;
+        --color2: violet;
+        --color3: fuchsia;
+        --color4: orchid;
+        --color5: plum;
+        --color6: lavender;
+        --finalSize: 40vmin;
+        left: 30%;
+        top: 60%;
+        animation-delay: -0.25s;
+    }

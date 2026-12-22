@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="board"
+   viewBox="-128.211 -52.033 350 200"
+   version="1.1"
+   sodipodi:docname="hats-single-hat.svg"
+   width="350"
+   height="200"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview36"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.1016724"
+     inkscape:cx="255.52061"
+     inkscape:cy="158.39554"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="board"
+     showguides="true">
+    <inkscape:grid
+       id="grid19"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14902"
+       empspacing="5"
+       dotted="false"
+       gridanglex="30"
+       gridanglez="30"
+       visible="false" />
+  </sodipodi:namedview>
+<defs id="defs1">
+<style id="style1"> 
+   .hat-outline {            
+      stroke: #FF0000;
+      stroke-width: 0.05px;
+      fill: none;      
+   }
+   
+   .kite {
+      fill: none;
+      stroke: #666666;
+      stroke-width: 0.02px;
+      stroke-linejoin: miter;      
+   }
+   
+   .kite-filled {                  
+      fill: #070F09;
+   }
+   
+   .t-metatile .kite {
+      fill: #D41279;
+      fill-opacity: 0.75;
+   }      
+   
+   .f-metatile .kite { 
+      fill: #ffffff;
+      fill-opacity: 0.75;
+   }
+   
+   .p-metatile .kite {
+      fill: #91CB3E; 
+      fill-opacity: 0.75;
+   }
+   
+   .h-metatile .hat .kite { 
+      fill: #53A548;
+      fill-opacity: 0.75;
+   }
+   
+   .h-metatile .hat-flipped .kite { 
+      fill: #EEE82C;
+      fill-opacity: 0.75;
+   }   
+   </style>
+</defs>
+  <g
+     transform="matrix(30.753148,-17.570632,-17.570628,-30.753149,-257.93206,-0.25399709)"
+     id="g10">
+    <g
+       class="hat"
+       transform="rotate(150.28793,3.370267,-1.7969758)"
+       id="g9">
+      <path
+         d="M -3,1.7320508 V 0 h -1 l -0.5,0.8660254 z"
+         class="kite kite-7"
+         id="path1" />
+      <path
+         d="M -3,1.7320508 V 0 h 1 l 0.5,0.8660254 z"
+         class="kite kite-6"
+         id="path2" />
+      <path
+         d="M -3,-1.7320508 -1.5,-0.86602541 -2,-1e-8 h -1 z"
+         class="kite kite-5"
+         id="path3" />
+      <path
+         d="M -3,-1.7320508 -1.5,-0.86602541 -1,-1.7320508 -1.5,-2.5980762 Z"
+         class="kite kite-4"
+         id="path4" />
+      <path
+         d="M 0,0 -1.5,0.8660254 -2,0 -1.5,-0.8660254 Z"
+         class="kite kite-2"
+         id="path5" />
+      <path
+         d="M 0,0 V 1.7320508 H -1 L -1.5,0.86602541 Z"
+         class="kite kite-1"
+         id="path6" />
+      <path
+         d="M 0,0 1.5,0.8660254 1,1.7320508 H 0 Z"
+         class="kite kite-0"
+         id="path7" />
+      <path
+         d="m 0,0 v -1.7320508 h -1 l -0.5,0.86602539 z"
+         class="kite kite-3"
+         id="path8" />
+      <path
+         d="M 0,0 V -1.7320508 H -1 L -1.5,-2.5980762 -3,-1.7320508 V 0 H -4 L -4.5,0.8660254 -3,1.7320508 -1.5,0.8660254 -1,1.7320508 H 1 L 1.5,0.8660254 Z"
+         class="hat-outline"
+         id="path9" />
+    </g>
+  </g>
+</svg>

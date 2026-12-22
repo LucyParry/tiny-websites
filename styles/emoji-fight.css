@@ -4,7 +4,6 @@ html {
     --accent-colour2: #e65c00;
     --shadow-colour: #878787;
     --top-offset: 40px;
-    /*--bg-svg-pattern: url("shared/dots.svg");*/
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: var(--main-bg-color);
     margin: 0;

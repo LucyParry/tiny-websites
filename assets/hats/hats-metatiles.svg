@@ -1,0 +1,559 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="board"
+   viewBox="-128.211 -52.033 350 200"
+   version="1.1"
+   sodipodi:docname="hats-metatiles.svg"
+   width="350"
+   height="200"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview36"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.1016724"
+     inkscape:cx="255.52061"
+     inkscape:cy="158.39554"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="board"
+     showguides="true">
+    <inkscape:grid
+       id="grid19"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14902"
+       empspacing="5"
+       dotted="false"
+       gridanglex="30"
+       gridanglez="30"
+       visible="false" />
+  </sodipodi:namedview>
+<defs id="defs1">
+<style id="style1"> 
+   .hat-outline {            
+      stroke: #FF0000;
+      stroke-width: 0.05px;
+      fill: none;      
+   }
+   
+   .kite {
+      fill: none;
+      stroke: #666666;
+      stroke-width: 0.02px;
+      stroke-linejoin: miter;      
+   }
+   
+   .kite-filled {                  
+      fill: #070F09;
+   }
+   
+   .t-metatile .kite {
+      fill: #D41279;
+      fill-opacity: 0.75;
+   }      
+   
+   .f-metatile .kite { 
+      fill: #ffffff;
+      fill-opacity: 0.75;
+   }
+   
+   .p-metatile .kite {
+      fill: #91CB3E; 
+      fill-opacity: 0.75;
+   }
+   
+   .h-metatile .hat .kite { 
+      fill: #53A548;
+      fill-opacity: 0.75;
+   }
+   
+   .h-metatile .hat-flipped .kite { 
+      fill: #EEE82C;
+      fill-opacity: 0.75;
+   }   
+   </style>
+</defs>
+  <g
+     transform="matrix(8.6827469,-4.9608367,-4.9608358,-8.6827472,78.251261,31.891803)"
+     class="t-metatile"
+     id="g10">
+    <g
+       class="hat"
+       transform="rotate(150.28793,3.370267,-1.7969758)"
+       id="g9">
+      <path
+         d="M -3,1.7320508 V 0 h -1 l -0.5,0.8660254 z"
+         class="kite kite-7"
+         id="path1" />
+      <path
+         d="M -3,1.7320508 V 0 h 1 l 0.5,0.8660254 z"
+         class="kite kite-6"
+         id="path2" />
+      <path
+         d="M -3,-1.7320508 -1.5,-0.86602541 -2,-1e-8 h -1 z"
+         class="kite kite-5"
+         id="path3" />
+      <path
+         d="M -3,-1.7320508 -1.5,-0.86602541 -1,-1.7320508 -1.5,-2.5980762 Z"
+         class="kite kite-4"
+         id="path4" />
+      <path
+         d="M 0,0 -1.5,0.8660254 -2,0 -1.5,-0.8660254 Z"
+         class="kite kite-2"
+         id="path5" />
+      <path
+         d="M 0,0 V 1.7320508 H -1 L -1.5,0.86602541 Z"
+         class="kite kite-1"
+         id="path6" />
+      <path
+         d="M 0,0 1.5,0.8660254 1,1.7320508 H 0 Z"
+         class="kite kite-0"
+         id="path7" />
+      <path
+         d="m 0,0 v -1.7320508 h -1 l -0.5,0.86602539 z"
+         class="kite kite-3"
+         id="path8" />
+      <path
+         d="M 0,0 V -1.7320508 H -1 L -1.5,-2.5980762 -3,-1.7320508 V 0 H -4 L -4.5,0.8660254 -3,1.7320508 -1.5,0.8660254 -1,1.7320508 H 1 L 1.5,0.8660254 Z"
+         class="hat-outline"
+         id="path9" />
+    </g>
+  </g>
+  <g
+     id="g20"
+     class="p-metatile"
+     transform="translate(-67.177099,-95.702773)">
+    <g
+       transform="matrix(8.6827469,-4.9608367,-4.9608358,-8.6827472,68.61781,92.264043)"
+       id="g10-5">
+      <g
+         class="hat"
+         transform="rotate(150.28793,3.370267,-1.7969758)"
+         id="g9-6">
+        <path
+           d="M -3,1.7320508 V 0 h -1 l -0.5,0.8660254 z"
+           class="kite kite-7"
+           id="path1-8" />
+        <path
+           d="M -3,1.7320508 V 0 h 1 l 0.5,0.8660254 z"
+           class="kite kite-6"
+           id="path2-1" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -2,-1e-8 h -1 z"
+           class="kite kite-5"
+           id="path3-9" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -1,-1.7320508 -1.5,-2.5980762 Z"
+           class="kite kite-4"
+           id="path4-5" />
+        <path
+           d="M 0,0 -1.5,0.8660254 -2,0 -1.5,-0.8660254 Z"
+           class="kite kite-2"
+           id="path5-0" />
+        <path
+           d="M 0,0 V 1.7320508 H -1 L -1.5,0.86602541 Z"
+           class="kite kite-1"
+           id="path6-6" />
+        <path
+           d="M 0,0 1.5,0.8660254 1,1.7320508 H 0 Z"
+           class="kite kite-0"
+           id="path7-9" />
+        <path
+           d="m 0,0 v -1.7320508 h -1 l -0.5,0.86602539 z"
+           class="kite kite-3"
+           id="path8-3" />
+        <path
+           d="M 0,0 V -1.7320508 H -1 L -1.5,-2.5980762 -3,-1.7320508 V 0 H -4 L -4.5,0.8660254 -3,1.7320508 -1.5,0.8660254 -1,1.7320508 H 1 L 1.5,0.8660254 Z"
+           class="hat-outline"
+           id="path9-1" />
+      </g>
+    </g>
+    <g
+       transform="matrix(8.6376592,5.0390606,5.0391055,-8.6375827,89.149043,21.110353)"
+       id="g10-3">
+      <g
+         class="hat"
+         transform="rotate(150.28793,3.370267,-1.7969758)"
+         id="g9-4">
+        <path
+           d="M -3,1.7320508 V 0 h -1 l -0.5,0.8660254 z"
+           class="kite kite-7"
+           id="path1-4" />
+        <path
+           d="M -3,1.7320508 V 0 h 1 l 0.5,0.8660254 z"
+           class="kite kite-6"
+           id="path2-2" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -2,-1e-8 h -1 z"
+           class="kite kite-5"
+           id="path3-5" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -1,-1.7320508 -1.5,-2.5980762 Z"
+           class="kite kite-4"
+           id="path4-3" />
+        <path
+           d="M 0,0 -1.5,0.8660254 -2,0 -1.5,-0.8660254 Z"
+           class="kite kite-2"
+           id="path5-9" />
+        <path
+           d="M 0,0 V 1.7320508 H -1 L -1.5,0.86602541 Z"
+           class="kite kite-1"
+           id="path6-2" />
+        <path
+           d="M 0,0 1.5,0.8660254 1,1.7320508 H 0 Z"
+           class="kite kite-0"
+           id="path7-0" />
+        <path
+           d="m 0,0 v -1.7320508 h -1 l -0.5,0.86602539 z"
+           class="kite kite-3"
+           id="path8-1" />
+        <path
+           d="M 0,0 V -1.7320508 H -1 L -1.5,-2.5980762 -3,-1.7320508 V 0 H -4 L -4.5,0.8660254 -3,1.7320508 -1.5,0.8660254 -1,1.7320508 H 1 L 1.5,0.8660254 Z"
+           class="hat-outline"
+           id="path9-4" />
+      </g>
+    </g>
+  </g>
+  <g
+     id="g20-1"
+     class="f-metatile"
+     transform="translate(-66.983299,-20.333473)">
+    <g
+       transform="matrix(8.6827469,-4.9608367,-4.9608358,-8.6827472,68.61781,92.264043)"
+       id="g10-5-8">
+      <g
+         class="hat"
+         transform="rotate(150.28793,3.370267,-1.7969758)"
+         id="g9-6-7">
+        <path
+           d="M -3,1.7320508 V 0 h -1 l -0.5,0.8660254 z"
+           class="kite kite-7"
+           id="path1-8-7" />
+        <path
+           d="M -3,1.7320508 V 0 h 1 l 0.5,0.8660254 z"
+           class="kite kite-6"
+           id="path2-1-0" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -2,-1e-8 h -1 z"
+           class="kite kite-5"
+           id="path3-9-7" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -1,-1.7320508 -1.5,-2.5980762 Z"
+           class="kite kite-4"
+           id="path4-5-4" />
+        <path
+           d="M 0,0 -1.5,0.8660254 -2,0 -1.5,-0.8660254 Z"
+           class="kite kite-2"
+           id="path5-0-3" />
+        <path
+           d="M 0,0 V 1.7320508 H -1 L -1.5,0.86602541 Z"
+           class="kite kite-1"
+           id="path6-6-3" />
+        <path
+           d="M 0,0 1.5,0.8660254 1,1.7320508 H 0 Z"
+           class="kite kite-0"
+           id="path7-9-2" />
+        <path
+           d="m 0,0 v -1.7320508 h -1 l -0.5,0.86602539 z"
+           class="kite kite-3"
+           id="path8-3-7" />
+        <path
+           d="M 0,0 V -1.7320508 H -1 L -1.5,-2.5980762 -3,-1.7320508 V 0 H -4 L -4.5,0.8660254 -3,1.7320508 -1.5,0.8660254 -1,1.7320508 H 1 L 1.5,0.8660254 Z"
+           class="hat-outline"
+           id="path9-1-4" />
+      </g>
+    </g>
+    <g
+       transform="matrix(8.6376592,5.0390606,5.0391055,-8.6375827,89.149043,21.110353)"
+       id="g10-3-6">
+      <g
+         class="hat"
+         transform="rotate(150.28793,3.370267,-1.7969758)"
+         id="g9-4-4">
+        <path
+           d="M -3,1.7320508 V 0 h -1 l -0.5,0.8660254 z"
+           class="kite kite-7"
+           id="path1-4-6" />
+        <path
+           d="M -3,1.7320508 V 0 h 1 l 0.5,0.8660254 z"
+           class="kite kite-6"
+           id="path2-2-8" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -2,-1e-8 h -1 z"
+           class="kite kite-5"
+           id="path3-5-8" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -1,-1.7320508 -1.5,-2.5980762 Z"
+           class="kite kite-4"
+           id="path4-3-8" />
+        <path
+           d="M 0,0 -1.5,0.8660254 -2,0 -1.5,-0.8660254 Z"
+           class="kite kite-2"
+           id="path5-9-8" />
+        <path
+           d="M 0,0 V 1.7320508 H -1 L -1.5,0.86602541 Z"
+           class="kite kite-1"
+           id="path6-2-7" />
+        <path
+           d="M 0,0 1.5,0.8660254 1,1.7320508 H 0 Z"
+           class="kite kite-0"
+           id="path7-0-7" />
+        <path
+           d="m 0,0 v -1.7320508 h -1 l -0.5,0.86602539 z"
+           class="kite kite-3"
+           id="path8-1-5" />
+        <path
+           d="M 0,0 V -1.7320508 H -1 L -1.5,-2.5980762 -3,-1.7320508 V 0 H -4 L -4.5,0.8660254 -3,1.7320508 -1.5,0.8660254 -1,1.7320508 H 1 L 1.5,0.8660254 Z"
+           class="hat-outline"
+           id="path9-4-5" />
+      </g>
+    </g>
+  </g>
+  <g
+     class="h-metatile"
+     id="g2-9"
+     transform="translate(-344.03316,-25.898936)">
+    <g
+       transform="matrix(-0.04516284,9.9998977,9.9998975,0.04516377,328.37507,33.91055)"
+       id="g10-6-0">
+      <g
+         class="hat"
+         transform="rotate(150.28793,3.370267,-1.7969758)"
+         id="g9-1-6">
+        <path
+           d="M -3,1.7320508 V 0 h -1 l -0.5,0.8660254 z"
+           class="kite kite-7"
+           id="path1-9-80" />
+        <path
+           d="M -3,1.7320508 V 0 h 1 l 0.5,0.8660254 z"
+           class="kite kite-6"
+           id="path2-5-0" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -2,-1e-8 h -1 z"
+           class="kite kite-5"
+           id="path3-1-4" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -1,-1.7320508 -1.5,-2.5980762 Z"
+           class="kite kite-4"
+           id="path4-8-4" />
+        <path
+           d="M 0,0 -1.5,0.8660254 -2,0 -1.5,-0.8660254 Z"
+           class="kite kite-2"
+           id="path5-8-52" />
+        <path
+           d="M 0,0 V 1.7320508 H -1 L -1.5,0.86602541 Z"
+           class="kite kite-1"
+           id="path6-0-22" />
+        <path
+           d="M 0,0 1.5,0.8660254 1,1.7320508 H 0 Z"
+           class="kite kite-0"
+           id="path7-6-74" />
+        <path
+           d="m 0,0 v -1.7320508 h -1 l -0.5,0.86602539 z"
+           class="kite kite-3"
+           id="path8-6-2" />
+        <path
+           d="M 0,0 V -1.7320508 H -1 L -1.5,-2.5980762 -3,-1.7320508 V 0 H -4 L -4.5,0.8660254 -3,1.7320508 -1.5,0.8660254 -1,1.7320508 H 1 L 1.5,0.8660254 Z"
+           class="hat-outline"
+           id="path9-49-1" />
+      </g>
+    </g>
+    <g
+       transform="matrix(-8.6375841,-5.039061,-5.0390617,8.6375834,329.21727,141.01818)"
+       id="g10-6-2-7">
+      <g
+         class="hat"
+         transform="rotate(150.28793,3.370267,-1.7969758)"
+         id="g9-1-3-8">
+        <path
+           d="M -3,1.7320508 V 0 h -1 l -0.5,0.8660254 z"
+           class="kite kite-7"
+           id="path1-9-7-1" />
+        <path
+           d="M -3,1.7320508 V 0 h 1 l 0.5,0.8660254 z"
+           class="kite kite-6"
+           id="path2-5-7-2" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -2,-1e-8 h -1 z"
+           class="kite kite-5"
+           id="path3-1-57-2" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -1,-1.7320508 -1.5,-2.5980762 Z"
+           class="kite kite-4"
+           id="path4-8-0-2" />
+        <path
+           d="M 0,0 -1.5,0.8660254 -2,0 -1.5,-0.8660254 Z"
+           class="kite kite-2"
+           id="path5-8-5-5" />
+        <path
+           d="M 0,0 V 1.7320508 H -1 L -1.5,0.86602541 Z"
+           class="kite kite-1"
+           id="path6-0-9-97" />
+        <path
+           d="M 0,0 1.5,0.8660254 1,1.7320508 H 0 Z"
+           class="kite kite-0"
+           id="path7-6-7-2" />
+        <path
+           d="m 0,0 v -1.7320508 h -1 l -0.5,0.86602539 z"
+           class="kite kite-3"
+           id="path8-6-7-56" />
+        <path
+           d="M 0,0 V -1.7320508 H -1 L -1.5,-2.5980762 -3,-1.7320508 V 0 H -4 L -4.5,0.8660254 -3,1.7320508 -1.5,0.8660254 -1,1.7320508 H 1 L 1.5,0.8660254 Z"
+           class="hat-outline"
+           id="path9-49-5-2" />
+      </g>
+    </g>
+    <g
+       transform="matrix(-0.04516284,9.9998977,9.9998975,0.04516377,388.35535,33.897483)"
+       id="g10-6-5-3">
+      <g
+         class="hat"
+         transform="rotate(150.28793,3.370267,-1.7969758)"
+         id="g9-1-1-5">
+        <path
+           d="M -3,1.7320508 V 0 h -1 l -0.5,0.8660254 z"
+           class="kite kite-7"
+           id="path1-9-1-6" />
+        <path
+           d="M -3,1.7320508 V 0 h 1 l 0.5,0.8660254 z"
+           class="kite kite-6"
+           id="path2-5-9-1" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -2,-1e-8 h -1 z"
+           class="kite kite-5"
+           id="path3-1-5-5" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -1,-1.7320508 -1.5,-2.5980762 Z"
+           class="kite kite-4"
+           id="path4-8-9-0" />
+        <path
+           d="M 0,0 -1.5,0.8660254 -2,0 -1.5,-0.8660254 Z"
+           class="kite kite-2"
+           id="path5-8-9-0" />
+        <path
+           d="M 0,0 V 1.7320508 H -1 L -1.5,0.86602541 Z"
+           class="kite kite-1"
+           id="path6-0-4-9" />
+        <path
+           d="M 0,0 1.5,0.8660254 1,1.7320508 H 0 Z"
+           class="kite kite-0"
+           id="path7-6-3-0" />
+        <path
+           d="m 0,0 v -1.7320508 h -1 l -0.5,0.86602539 z"
+           class="kite kite-3"
+           id="path8-6-5-08" />
+        <path
+           d="M 0,0 V -1.7320508 H -1 L -1.5,-2.5980762 -3,-1.7320508 V 0 H -4 L -4.5,0.8660254 -3,1.7320508 -1.5,0.8660254 -1,1.7320508 H 1 L 1.5,0.8660254 Z"
+           class="hat-outline"
+           id="path9-49-7-1" />
+      </g>
+    </g>
+    <g
+       transform="matrix(-0.04157323,-9.9999133,9.9999131,-0.04157416,358.33085,158.92996)"
+       id="g19-6-07">
+      <g
+         class="hat hat-flipped"
+         transform="rotate(150.28793,3.370267,-1.7969758)"
+         id="g18-0-7">
+        <path
+           d="M -3,1.7320508 V 0 h -1 l -0.5,0.8660254 z"
+           class="kite kite-7"
+           id="path10-4-77" />
+        <path
+           d="M -3,1.7320508 V 0 h 1 l 0.5,0.8660254 z"
+           class="kite kite-6"
+           id="path11-0-2" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -2,-1e-8 h -1 z"
+           class="kite kite-5"
+           id="path12-2-77" />
+        <path
+           d="M -3,-1.7320508 -1.5,-0.86602541 -1,-1.7320508 -1.5,-2.5980762 Z"
+           class="kite kite-4"
+           id="path13-3-56" />
+        <path
+           d="M 0,0 -1.5,0.8660254 -2,0 -1.5,-0.8660254 Z"
+           class="kite kite-2"
+           id="path14-8-1" />
+        <path
+           d="M 0,0 V 1.7320508 H -1 L -1.5,0.86602541 Z"
+           class="kite kite-1"
+           id="path15-1-01" />
+        <path
+           d="M 0,0 1.5,0.8660254 1,1.7320508 H 0 Z"
+           class="kite kite-0"
+           id="path16-4-0" />
+        <path
+           d="m 0,0 v -1.7320508 h -1 l -0.5,0.86602539 z"
+           class="kite kite-3"
+           id="path17-9-0" />
+        <path
+           d="M 0,0 V -1.7320508 H -1 L -1.5,-2.5980762 -3,-1.7320508 V 0 H -4 L -4.5,0.8660254 -3,1.7320508 -1.5,0.8660254 -1,1.7320508 H 1 L 1.5,0.8660254 Z"
+           class="hat-outline"
+           id="path18-8-5" />
+      </g>
+    </g>
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-weight:normal;font-size:21.3333px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none"
+     x="-92.640877"
+     y="33.999779"
+     id="text1"><tspan
+       sodipodi:role="line"
+       id="tspan1"
+       x="-92.640877"
+       y="33.999779"
+       style="font-size:21.3333px">H</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-weight:normal;font-size:21.3333px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none"
+     x="148.81023"
+     y="20.568695"
+     id="text2"><tspan
+       sodipodi:role="line"
+       id="tspan2"
+       x="148.81023"
+       y="20.568695">T</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-weight:normal;font-size:21.3333px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none"
+     x="67.116234"
+     y="66.677353"
+     id="text3"><tspan
+       sodipodi:role="line"
+       id="tspan3"
+       x="67.116234"
+       y="66.677353">F</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-weight:normal;font-size:21.3333px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none"
+     x="67.116226"
+     y="-9.5703449"
+     id="text4"><tspan
+       sodipodi:role="line"
+       id="tspan4"
+       x="67.116226"
+       y="-9.5703449"
+       style="font-size:21.3333px">P</tspan></text>
+</svg>
