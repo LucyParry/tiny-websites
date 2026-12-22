@@ -15,7 +15,7 @@
 
             .kite-curve {
                 fill: none;
-                stroke: #f3a342;
+                stroke: #A00028;
                 stroke-width: 0.1px;
                 stroke-linecap: round;
             }

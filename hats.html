@@ -8,6 +8,10 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <style>
+        :root {
+            --curve-color: #A00028;
+        }
+
         html {
             margin: 1em;
             height: 100%;
@@ -24,6 +28,11 @@
 
         .controls {
             background: #ffffff;
+        }
+
+        .curve-color-input {
+            width: 3rem;
+            height: 2.5rem;
         }
 
         table {
@@ -95,7 +104,7 @@
 
         .kite-curve {
             fill: none;
-            stroke: #00008b;
+            stroke: var(--curve-color);
             stroke-width: 0.1px;
             stroke-linecap: round;
         }
@@ -4545,7 +4554,8 @@
                 </svg>
             </div>
             <div class="col-lg-2">
-                <input type="number" class="form-control mb-2" id="input-decimal">
+                <input type="number" class="form-control mb-2" id="input-decimal" aria-label="Configuration ID"
+                    min="0" max="255" step="1" required>
                 <table>
                     <thead>
                         <tr>
@@ -4842,6 +4852,11 @@
                         <input class="form-check-input" type="checkbox" id="toggle-hat-curves" checked>
                         <label class="form-check-label" for="toggle-hat-curves">Show hat curves</label>
                     </div>
+                    <div class="mt-2">
+                        <label class="form-label mb-1" for="curve-color">Curve colour</label>
+                        <input type="color" class="form-control form-control-color curve-color-input" id="curve-color"
+                            value="#A00028" title="Choose curve colour">
+                    </div>
                 </div>
                 <div class="d-flex flex-column bd-highlight mb-3 w-50">
                     <button class="btn btn-secondary m-1" id="btn-start">Start</button>
@@ -4872,27 +4887,27 @@
                 }
             }
 
-            function nextPattern(movePlaces) {
+            function showPattern(patternDecimal) {
                 resetElements();
-
-                newPatternDecimal = (currentPatternDecimal + movePlaces)
-                currentPatternDecimal = newPatternDecimal < 0 ? 256 + newPatternDecimal : newPatternDecimal;
-                currentPatternDecimal = currentPatternDecimal % 256;
-
-                let currentPatternBinary = decimalToBinary(currentPatternDecimal).split('');
+                currentPatternDecimal = patternDecimal;
+                let currentPatternBinary = decimalToBinary(currentPatternDecimal).padStart(8, '0').split('');
                 currentPatternBinary = currentPatternBinary.reverse();
 
                 document.querySelector('#input-decimal').value = currentPatternDecimal;
 
-                for (let i = 0; i < currentPatternBinary.length; i++) {
-                    document.querySelector(`#places-${i}`).innerHTML = currentPatternBinary[i];
-                    if (currentPatternBinary[i] == 1) {
+                for (let i = 0; i < 8; i++) {
+                    document.querySelector(`#places-${i}`).textContent = currentPatternBinary[i];
+                    if (currentPatternBinary[i] === '1') {
                         let elements = document.querySelectorAll(`.kite-${i}`);
                         for (var j = 0; j < elements.length; j++) {
                             elements[j].classList.add('kite-filled');
                         }
                     }
                 }
+            };
+
+            function nextPattern(movePlaces) {
+                showPattern((currentPatternDecimal + movePlaces + 256) % 256);
             };
 
             function startPatternCycle() {
@@ -4909,9 +4924,13 @@
             }
 
             let PageOnLoad = function () {
-                currentPatternDecimal = 0;
                 patternCycling = false;
-                document.querySelector('#input-decimal').value = currentPatternDecimal;
+                showPattern(0);
+                document.querySelector('#input-decimal').addEventListener('change', (event) => {
+                    if (event.target.reportValidity()) {
+                        showPattern(event.target.valueAsNumber);
+                    }
+                });
                 document.querySelector('#btn-start').onclick = () => { startPatternCycle(); };
                 document.querySelector('#btn-stop').onclick = () => { stopPatternCycle(); };
                 document.querySelector('#btn-next').onclick = () => { nextPattern(1); };
@@ -4922,6 +4941,9 @@
                 document.querySelector('#toggle-hat-curves').onchange = (event) => {
                     document.body.classList.toggle('hide-hat-curves', !event.target.checked);
                 };
+                document.querySelector('#curve-color').addEventListener('input', (event) => {
+                    document.documentElement.style.setProperty('--curve-color', event.target.value);
+                });
             }
 
         </script>
