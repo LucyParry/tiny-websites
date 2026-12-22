@@ -82,6 +82,10 @@
             fill: none;
         }
 
+        .hide-hat-outlines .hat-outline {
+            visibility: hidden;
+        }
+
         .kite {
             fill: none;
             stroke: #666666;
@@ -4388,7 +4392,7 @@
                     </tbody>
                 </table>
             </div>
-            <div class="col-lg-6">
+            <div class="col-lg-4">
 
                     <svg id="board" viewBox="-128.211 -35 350 200" version="1.1"
                         sodipodi:docname="hats-metatiles.svg" width="350" height="200"
@@ -4638,8 +4642,12 @@
                     </svg>
                 
             </div>
-            <div class="col-lg-2">
-                <div class="d-flex flex-column bd-highlight mb-3">
+            <div class="col-lg-4 d-flex align-items-start">
+                <div class="form-check w-50 mt-2">
+                    <input class="form-check-input" type="checkbox" id="toggle-hat-outlines" checked>
+                    <label class="form-check-label" for="toggle-hat-outlines">Show hat outlines</label>
+                </div>
+                <div class="d-flex flex-column bd-highlight mb-3 w-50">
                     <button class="btn btn-secondary m-1" id="btn-start">Start</button>
                     <button class="btn btn-secondary m-1" id="btn-stop">Stop</button>
                     <button class="btn btn-secondary m-1" id="btn-previous">Previous</button>
@@ -4712,6 +4720,9 @@
                 document.querySelector('#btn-stop').onclick = () => { stopPatternCycle(); };
                 document.querySelector('#btn-next').onclick = () => { nextPattern(1); };
                 document.querySelector('#btn-previous').onclick = () => { nextPattern(-1); };
+                document.querySelector('#toggle-hat-outlines').onchange = (event) => {
+                    document.body.classList.toggle('hide-hat-outlines', !event.target.checked);
+                };
             }
 
         </script>
